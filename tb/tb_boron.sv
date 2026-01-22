@@ -1,8 +1,8 @@
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
 // Company: 
-// Engineer: 
-// 
+// Engineer: Yusuf SUR
+// yusuf.sur@sabanciuniv.edu
 // Create Date: 19.08.2025 10:15:37
 // Design Name: 
 // Module Name: tb_boron

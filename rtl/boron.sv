@@ -4,7 +4,8 @@
 /* verilator lint_off UNUSEDSIGNAL */
 /* verilator lint_off CASEINCOMPLETE */
 
-// Written by Yusuf SUR yusuf.sur@sabanciuniv.edu
+// Written by Yusuf SUR
+// yusuf.sur@sabanciuniv.edu
 
 module boron 
 (
